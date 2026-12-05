@@ -1,0 +1,5 @@
+print("Média obtida durante os testes realizados!")
+teste1 = float(input("Informe qual foi o valor obtido no 1°Teste: "))
+teste2 = float(input("Informe qual foi o valor obtido no 2°Teste: "))
+teste3 = float(input("Informe qual foi o valor obtido no 3°Teste: "))
+print("A média obtida referente a estes três testes é: ", (teste1 + teste2 + teste3) / 3)
